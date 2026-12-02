@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 286" role="img" aria-labelledby="title description">
+  <title id="title">Terminal de Jhonathan dos Reis</title>
+  <desc id="description">Perfil de desenvolvedor Java full stack com animação de digitação e uma ilustração de blocos conectados.</desc>
+  <defs>
+    <linearGradient id="shell" x2="1" y2="1">
+      <stop stop-color="#181735"/>
+      <stop offset="1" stop-color="#0b1224"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ad8bff"/>
+      <stop offset="1" stop-color="#59e8cb"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#827eb2" opacity=".26"/>
+    </pattern>
+    <clipPath id="command">
+      <rect class="reveal" x="58" y="71" width="244" height="25"/>
+    </clipPath>
+    <style>
+      text { font-family: Consolas, "Liberation Mono", monospace; }
+      @media (prefers-reduced-motion: no-preference) {
+        .reveal { animation: type 1s steps(19, end) both; }
+        .response { animation: appear .4s 1s both; }
+        .cursor { animation: blink 1.1s 1.4s step-end infinite; }
+        .signal { animation: glow 3.2s ease-in-out infinite alternate; }
+      }
+      @keyframes type { from { width: 0; } to { width: 244px; } }
+      @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes blink { 50% { opacity: .2; } }
+      @keyframes glow { from { opacity: .42; } to { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="838" height="284" rx="22" fill="url(#shell)" stroke="#514574" stroke-width="2"/>
+  <path d="M2 47h836" stroke="#3b3559"/>
+  <circle cx="25" cy="24" r="5" fill="#ff779b"/>
+  <circle cx="43" cy="24" r="5" fill="#ffcf80"/>
+  <circle cx="61" cy="24" r="5" fill="#59e8cb"/>
+  <text x="420" y="29" text-anchor="middle" font-size="14" fill="#c1b9dd">jhonathandosreis / profile</text>
+  <text x="34" y="91" font-size="18" fill="#59e8cb">$</text>
+  <text x="58" y="91" font-size="18" fill="#e4def7" clip-path="url(#command)">cat developer.json</text>
+  <g class="response">
+    <text x="34" y="151" font-size="40" font-weight="700" fill="#f6f0ff">Jhonathan dos Reis</text>
+    <text x="36" y="188" font-size="23" fill="#c3a7ff">Java Full Stack Developer</text>
+    <text x="36" y="232" font-size="16" fill="#d0c9e6">Spring Boot · TypeScript · Goiânia, BR</text>
+    <rect class="cursor" x="36" y="249" width="10" height="14" rx="2" fill="#59e8cb"/>
+  </g>
+  <path d="M541 49h280v216H541z" fill="url(#grid)"/>
+  <g fill="#181640" stroke="url(#accent)" stroke-width="2" stroke-linejoin="round">
+    <path d="M682 122l82 45v29l-82 45-82-45v-29z"/>
+    <path d="M600 167l82 45 82-45m-82 45v29" fill="none"/>
+    <path d="M682 78l82 45v29l-82 45-82-45v-29z"/>
+    <path d="M600 123l82 45 82-45m-82 45v29" fill="none"/>
+  </g>
+  <path class="signal" d="M655 110l-17 9 17 9m14 10 21-36m20 8 17 9-17 9" fill="none" stroke="#72f6d7" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</svg>
